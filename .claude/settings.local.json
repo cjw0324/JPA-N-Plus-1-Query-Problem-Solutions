@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./gradlew test:*)",
+      "Bash(jar tf:*)",
+      "Bash(./gradlew dependencies:*)",
+      "WebFetch(domain:docs.hibernate.org)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:docs.jboss.org)",
+      "WebSearch"
+    ]
+  }
+}
